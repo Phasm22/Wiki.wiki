@@ -2,11 +2,11 @@
 The Proxmox cluster, consisting of two Dell Optiplex Micros, hosts a variety of services that contribute to the functionality and versatility of the lab. Here's a brief overview of the services running on the Proxmox cluster:
 
 ## Pi-hole
-Two instances of Pi-hole are running on the cluster. Pi-hole is a network-wide ad-blocking application. One instance serves the lab network, while the other serves the home network. You can add a custom blocklist for extra protection. So a network-wide ad block in combination with a browser-level app like uBlock offers maximum protection when on the internet.
+Two instances of Pi-hole are running on the cluster. Pi-hole is a network-wide ad-blocking application. One instance serves the lab network, while the other serves the home network. You can add a custom blocklist for extra protection. So, a network-wide ad block in combination with a browser-level app like uBlock offers maximum protection when on the internet.
 ![image](https://github.com/Phasm22/Wiki/assets/92405484/a2423858-f253-404d-8c56-e41a21e2461f)
 
 ## PiVPN
-PiVPN, essentially a WireGuard VPN server, also runs on the cluster. This allows secure remote access to the lab from anywhere. It is only CMD but offers QR codes to add a client device easily. Having the WireGuard app makes connecting seamless. On my iPhone, I can connect using Siri, and on a laptop, a hotkey can be configured, so the accessibility is excellent.
+PiVPN, essentially a WireGuard VPN server, also runs on the cluster. This allows secure remote access to the lab from anywhere. It is only CMD but offers QR codes to add client devices easily. Having the WireGuard app makes connecting seamless. On my iPhone, I can connect using Siri, and on a laptop, a hotkey can be configured, so the accessibility is excellent.
 
 ## OPNsense Backup VM
 A backup VM for OPNsense is set up on the cluster. If the primary OPNsense machine fails, this VM can take over its duties, ensuring uninterrupted network routing and firewall services.

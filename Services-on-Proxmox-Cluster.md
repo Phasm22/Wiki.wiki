@@ -16,9 +16,10 @@ A Windows VM running Nessus is set up for vulnerability scanning. Nessus scans t
 ![image](https://github.com/Phasm22/Wiki/assets/92405484/21b0536e-ea5f-46c5-8204-bad7b8fc35e7)
 
 ## Homebridge
-Homebridge, a lightweight NodeJS server that emulates the iOS HomeKit API, also runs on the cluster. A USB to Ethernet adapter is passed through to Homebridge, allowing it to operate on the same network and avoid complex configuration.
+Homebridge, a lightweight NodeJS server that emulates the iOS HomeKit API, also runs on the cluster. A USB to Ethernet adapter is passed through to Homebridge, allowing it to operate on the same network and a
+void complex configuration.
 
-![Untitled design (3)](https://github.com/Phasm22/Wiki/assets/92405484/9bf37e4f-13cb-4cbc-a027-42e4d1a40eac)
+![Untitled design (4)](https://github.com/Phasm22/Wiki/assets/92405484/d0d1519a-8115-47ca-a10b-de23503b70d3)
 
 ## Code Server
 A code server is set up to provide a safe coding environment and reduce excess usage on the laptop. It runs a GitHub tunnel for easy and secure code access and management. This is also helpful because all the traffic is literally in an HTTP tunnel.

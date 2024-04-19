@@ -21,6 +21,19 @@ This is a search engine based on the Lucene library. It provides a distributed, 
 This leading centralized log management solution is built to open standards for capturing, storing, and enabling real-time analysis of terabytes of machine data.
 In addition to these, the machine also runs Portainer for easy Docker management, Jenkins for future CI/CD pipeline implementation, and Glances for cross-platform system monitoring.
 
+## YML config
+By putting these services in a yml file and using docker-compose, I can have a high stack availability. Each service has been configured with environment variables, volumes, and networks as needed. This shows an understanding of Docker and how to configure services.
+- All services in the stack are on one network, which isolates them from other networks. This is a good practice for security and organization.
+
+- Docker volumes are used for data persistence, which is a best practice.
+
+- The unless-stopped restart policy ensures that the services will always restart unless explicitly stopped by the user.
+
+- The depends_on option is used for service dependency management, which ensures that services start in the correct order.
+
+![image](https://github.com/Phasm22/Wiki/assets/92405484/57eaf427-bd12-4035-b8aa-6e2f057d27dc)
+
+
 # Results
 With this stack, I can create beautiful dashboards.
 

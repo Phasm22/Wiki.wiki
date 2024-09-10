@@ -9,21 +9,45 @@ Docker is installed on this machine to manage and isolate the various services r
 
 
 ## Overview
-The stack consists of multiple containers running on Docker, each with its purpose:
+The monitoring and analysis stack is composed of multiple containers running on Docker, each serving a specific purpose to ensure a robust and scalable observability solution:
 
-**Elasticsearch** is a powerful search and analytics engine. It is primarily used for storing logs and providing search capabilities for those logs.
+* **Elasticsearch:** This is a powerful search and analytics engine primarily used for storing logs and providing search capabilities for those logs.
+  > **Skill Application:** Deployed Elasticsearch as a scalable search and analytics engine within the stack, optimizing it for log storage and enabling 
+  quick data retrieval and analysis for system monitoring.
 
-**Grafana**: A leading open-source platform for monitoring and observability. Grafana allows you to query, visualize, alert, and understand your metrics no matter where they are stored. It connects with multiple data sources like Prometheus, InfluxDB, Elasticsearch, etc.
+***
 
-**Prometheus**: An open-source systems monitoring and alerting toolkit originally built at SoundCloud. Prometheus scrapes and stores metrics from configured targets at given intervals evaluates rule expressions, displays results, and triggers alerts if some condition is observed to be true.
+* **Grafana:** A leading open-source platform for monitoring and observability that allows querying, visualization, alerting, and understanding of metrics from various data sources like Prometheus, InfluxDB, and Elasticsearch.
+  > **Skill Application:** Implemented comprehensive monitoring and observability solutions using Grafana, enabling advanced visualizations and alerting 
+  on metrics across multiple environments.
 
-**Graylog**: A log management tool that helps you collect, index, and analyze any machine log from a centralized location. It provides a powerful querying and visualization capability for analyzing logs.
+***
 
-**InfluxDB**: An open-source time-series database that handles high write and query loads. It's often used to store metrics and events and is commonly used with Grafana for time-series analysis.
+* **Prometheus:** This is an open-source systems monitoring and alerting toolkit. Prometheus scrapes and stores metrics from configured targets at set intervals evaluates rule expressions, displays results, and triggers alerts if conditions are met.
+  > **Skill Application:** Configured Prometheus to scrape and store metrics from various targets, set up rule expressions, and trigger alerts, ensuring 
+  comprehensive monitoring coverage.
 
-**MongoDB**: A NoSQL database used by Graylog to store configuration data and log metadata. In this stack, it's used to provide a backend database for Graylog.
+***
 
-Node Exporter: A Prometheus exporter for hardware and OS metrics exposed by *nix kernels, allowing Prometheus to scrape and monitor system-level metrics from hosts.
+* **Graylog:** Graylog is a centralized log management tool for collecting, indexing, and analyzing machine logs from various sources. It provides powerful querying and visualization capabilities for analyzing logs.
+  > **Skill Application:** Set up and maintained Graylog for centralized log management, enabling the collection, indexing, and analysis of machine logs 
+  to support incident response and troubleshooting.
+
+***
+
+* **InfluxDB:** This is an open-source time-series database that handles high write and query loads. It is commonly used with Grafana for time-series analysis and is often employed to store metrics and events.
+  > **Skill Application:** Managed InfluxDB to store time-series data and metrics, optimizing it for integration with Grafana for advanced visualizations 
+  and historical data analysis.
+
+***
+
+* **MongoDB:** A NoSQL database used by Graylog to store configuration data and log metadata. In this stack, it acts as the backend database for Graylog.
+  > **Skill Application:** Administered MongoDB as the backend database for Graylog, ensuring reliable storage and retrieval of configuration data and 
+  log metadata.
+
+* **Node Exporter:** A Prometheus exporter for hardware and OS metrics exposed by Unix-like kernels, enabling Prometheus to scrape and monitor system-level metrics from hosts.
+  > ** Skill Application:** Integrated Node Exporter with Prometheus to monitor system-level metrics from Linux-based hosts, providing visibility into 
+  hardware and OS performance.
 
 ## YML config
 I can have a high stack availability by putting these services in a yml file and using docker-compose. Each service has been configured with environment variables, volumes, and networks as needed. This shows an understanding of Docker and how to configure services.
